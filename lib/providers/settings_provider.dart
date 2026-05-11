@@ -26,7 +26,7 @@ class AppSettings {
 @riverpod
 class Settings extends _$Settings {
   static const _apiUrlKey = 'api_url';
-  static const _defaultApiUrl = 'http://100.115.180.66:7008/api';
+  static const _defaultApiUrl = 'https://vault-app-5hex.onrender.com/api';
 
   @override
   AppSettings build() {

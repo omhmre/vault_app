@@ -27,7 +27,9 @@ func main() {
 
 	// 2. Cargar variables de entorno
 	if err := godotenv.Load(); err != nil {
-		slog.Warn("No se encontró archivo .env, usando variables del sistema")
+		slog.Info("Iniciando en modo producción (variables del sistema)")
+	} else {
+		slog.Info("Iniciando en modo desarrollo (.env cargado)")
 	}
 
 	// 3. Conectar a PostgreSQL (pgx/v5)
